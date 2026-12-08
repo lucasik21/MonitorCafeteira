@@ -166,7 +166,7 @@
 
     async function inicializar() {
       try {
-        const resposta = await fetch('./dados_precos.json');
+        const resposta = await fetch('./dados_precos.json?t=' + new Date().getTime(), { cache: 'no-store' });
         if (resposta.ok) {
           dados = await resposta.json();
         }
