@@ -40,5 +40,11 @@
     "plataforma": "Amazon",
     "preco": 479.0,
     "url": "https://a.co/d/08MUsjUM"
+  },
+  {
+    "data": "2026-12-12",
+    "plataforma": "Amazon",
+    "preco": 479.01,
+    "url": "https://a.co/d/08MUsjUM"
   }
 ]
