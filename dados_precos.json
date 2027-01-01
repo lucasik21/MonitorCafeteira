@@ -166,5 +166,11 @@
     "plataforma": "Amazon",
     "preco": 499.9,
     "url": "https://a.co/d/08MUsjUM"
+  },
+  {
+    "data": "2027-01-01",
+    "plataforma": "Amazon",
+    "preco": 504.8,
+    "url": "https://a.co/d/08MUsjUM"
   }
 ]
